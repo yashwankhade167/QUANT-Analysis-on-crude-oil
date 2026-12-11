@@ -1,0 +1,7 @@
+Scenario,Year,Assumed_Brent_USD_bbl,Est_India_Import_USD_bbl,Projected_Volume_MMT,Projected_Bill_USD_Bn,Projected_Bill_INR_Lakh_Cr
+Low Price / Soft Demand,2026,65.0,65.41,268.24,128.6,113.19
+Low Price / Soft Demand,2027,65.0,65.41,273.6,131.17,117.76
+Baseline Trend,2026,80.0,80.41,270.89,159.66,143.31
+Baseline Trend,2027,80.0,80.41,279.04,164.46,150.58
+High Geopolitical Shock,2026,100.0,100.41,272.18,200.32,185.05
+High Geopolitical Shock,2027,100.0,100.41,281.71,207.33,195.35
